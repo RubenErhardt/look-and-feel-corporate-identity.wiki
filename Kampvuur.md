@@ -12,5 +12,5 @@ Wij hebben als team besproken wat goed ging, wat niet goed ging en wat beter kan
 ## **Goede punten**
 Iedereen werkt als een team en komt afspraken na. We zijn allemaal tevreden over de manier waarop wij ons werk leveren. We hebben een taakverdeling gemaakt en iedereen houdt zich er keurig aan.
 
-**## Wat kan beter ?**
+## **Wat kan beter ?**
 Ondanks dat we goed samenwerken, kunnen we elkaar wel wat meer stimuleren en strenger zijn in ons werk.
