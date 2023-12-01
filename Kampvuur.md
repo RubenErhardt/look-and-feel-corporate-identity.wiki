@@ -1,7 +1,7 @@
-# Wij hebben als team besproken wat goed ging, wat niet goed ging en wat beter kan.
+****Wij hebben als team besproken wat goed ging, wat niet goed ging en wat beter kan.
 
 ## **Slechte punten**
-Jesse: Hadden wij gevraagd of er eventuele beperkingen waren omdat sommige antwoorden vaak in herhaling vielen. We vroegen of er hulp nodig was en of wij daar rekening mee moesten houden. Het leek ons handig dat hij voor zichzelf belangrijke punten noteert om te voorkomen dat hij die vergeet. Te veel herhaling kan irritatie veroorzaken voor anderen, en het is een aandachtspunt om aan te werken, vooral als hij in de toekomst in het bedrijfsleven werkt en in een team samenwerkt.
+**Jesse:** Hadden wij gevraagd of er eventuele beperkingen waren omdat sommige antwoorden vaak in herhaling vielen. We vroegen of er hulp nodig was en of wij daar rekening mee moesten houden. Het leek ons handig dat hij voor zichzelf belangrijke punten noteert om te voorkomen dat hij die vergeet. Te veel herhaling kan irritatie veroorzaken voor anderen, en het is een aandachtspunt om aan te werken, vooral als hij in de toekomst in het bedrijfsleven werkt en in een team samenwerkt.
 
 **Lesley:** Soms spreek hij binnensmonds en moet beter articuleren, waardoor het soms moeilijk te verstaan is. Het is een aandachtspunt om aan te werken, zodat er geen miscommunicatie ontstaat.
 
